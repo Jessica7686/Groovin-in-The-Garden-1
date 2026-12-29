@@ -1,0 +1,467 @@
+.background {
+	width: 100vw;
+	height: 100vh;
+	background: url("../images/comoband.jpg") no-repeat center fixed;
+	background-size: cover;
+}
+
+@font-face {
+	font-family: 'Commissioner Bold' ;
+	src: url(../fonts/Commissioner-Black.ttf) format('truetype');
+}
+
+
+.nav {
+	width: 100vw;
+	height: 40px;
+	position: fixed;
+	background: black;
+	z-index: 1;
+}
+
+.bigtext {
+	font-face: 'Commissioner Bold';
+	width: 100px;
+	height: 100px;
+	color: #FCFF32;
+	position: absolute;
+	top: 8%;
+	font-size: 50pt;
+}
+
+@keyframes bigtext_move {
+	0%, 100% { left: 0px; }
+	50% { left: -180px; }
+}
+
+.bigtext {
+	position: relative;
+	animation: bigtext_move 3s;
+}
+
+.nav ul {
+	background: black;
+}
+
+li {
+	float: right;
+	margin-right: 30px;
+	line-height: 40px;
+}
+
+.nav ul li a {
+	color: white;
+	text-decoration: none;
+	float: right;
+}
+
+.rectangle {
+	border: solid 1px black;
+	height: 300px;
+	width: 500px;
+	background: #FDFF97;
+	position: absolute;
+	bottom: 17%;
+	left: 62%;
+
+}
+
+
+.toptext {
+	font-size: 20pt;
+	position: absolute;
+	top: 10%;
+	left: 5%;
+	color: #186534;
+}
+
+.subtext {
+	font-size: 15pt;
+	position: absolute;
+	top: 25%;
+	left: 5%;
+}
+
+.subtext1 {
+	font-size: 15pt;
+	position: absolute;
+	top: 50%;
+	left: 5%;
+}
+
+.subtext2 {
+	font-size: 15pt;
+	position: absolute;
+	top: 65%;
+	left: 5%;
+}
+
+.medtext {
+	font-size: 25pt;
+	position: absolute;
+	top: 45%;
+	color: #FCFF32;
+}
+
+@keyframes medtext_move {
+	0%, 100% { left: 0px; }
+	50% { left: -150px; }
+}
+
+.medtext {
+	position: absolute;
+	animation: medtext_move 2s;
+}
+
+.performers {
+	width: 100vw; 
+	height: 1000vh;
+	font-size: 50pt;
+	background: url("../images/groovin in the garden.jpg") no-repeat center fixed;
+	margin: auto;
+	background-size: cover;
+	color: #FCFF32;
+}
+
+.section_img {
+	position: absolute;
+	width: 500pt;
+	height: 500pt;
+	top: 120%;
+	left: 10%;
+	border-radius: 20%;
+}
+
+.section_img1 {
+	position: absolute;
+	width: 250pt;
+	height: 200pt;
+	top: 220%;
+	left: 10%;
+	border-radius: 20%;
+}
+
+.section_img2 {
+	position: absolute;
+	width: 250pt;
+	height: 200pt;
+	top: 220%;
+	left: 40%;
+	border-radius: 20%;
+}
+
+.section_img3 {
+	position: absolute;
+	width: 250pt;
+	height: 200pt;
+	top: 220%;
+	left: 70%;
+	border-radius: 20%;
+}
+
+.section_img4 {
+	position: absolute;
+	width: 250pt;
+	height: 200pt;
+	top: 270%;
+	left: 10%;
+	border-radius: 20%;
+}
+
+.section_img5 {
+	position: absolute;
+	width: 250pt;
+	height: 200pt;
+	top: 270%;
+	left: 40%;
+	border-radius: 20%;
+}
+
+.section_img6 {
+	position: absolute;
+	width: 250pt;
+	height: 200pt;
+	top: 270%;
+	left: 70%;
+	border-radius: 20%;
+}
+
+.info {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 300pt;
+	height: 100pt;
+	top: 170%;
+	left: 50%;
+}
+
+@keyframes info_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info {
+	opacity: 0;
+	animation: info_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.8s;
+}
+
+
+.infotext {
+	position: absolute;
+	color: #186534;
+	font-size: 25pt;
+	top: 20%;
+	left: 18%;
+
+}
+
+
+.infotext1 {
+	position: absolute;
+	color: black;
+	font-size: 25pt;
+	top: 50%;
+	left: 30%;
+}
+
+
+.info2 {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 180pt;
+	height: 60pt;
+	top: 250%;
+	left: 13%;
+}
+
+.infotext2 {
+	position: absolute;
+	color: #186534;
+	font-size: 15pt;
+	top: 20%;
+	left: 10%;
+}
+
+.infotext21 {
+	position: absolute;
+	color: black;
+	font-size: 15pt;
+	top: 50%;
+	left: 35%;
+}
+
+@keyframes info2_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info2 {
+	opacity: 0;
+	animation: info2_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.10s;
+}
+
+.info3 {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 180pt;
+	height: 60pt;
+	top: 250%;
+	left: 43%;
+}
+
+.infotext3 {
+	position: absolute;
+	color: #186534;
+	font-size: 15pt;
+	top: 20%;
+	left: 28%;
+}
+
+.infotext31 {
+	position: absolute;
+	color: black;
+	font-size: 15pt;
+	top: 50%;
+	left: 35%;
+}
+
+
+@keyframes info3_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info3 {
+	opacity: 0;
+	animation: info3_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.10s;
+}
+
+.info4 {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 180pt;
+	height: 60pt;
+	top: 250%;
+	left: 73%;
+}
+
+.infotext4 {
+	position: absolute;
+	color: #186534;
+	font-size: 15pt;
+	top: 20%;
+	left: 20%;
+}
+
+.infotext41 {
+	position: absolute;
+	color: black;
+	font-size: 15pt;
+	top: 50%;
+	left: 40%;
+}
+
+@keyframes info4_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info4 {
+	opacity: 0;
+	animation: info4_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.10s;
+}
+
+.info5 {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 180pt;
+	height: 60pt;
+	top: 300%;
+	left: 13%;
+}
+
+.infotext5 {
+	position: absolute;
+	color: #186534;
+	font-size: 15pt;
+	top: 20%;
+	left: 22%;
+
+}
+
+.infotext51 {
+	position: absolute;
+	color: black;
+	font-size: 15pt;
+	top: 50%;
+	left: 38%;
+}
+
+@keyframes info5_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info5 {
+	opacity: 0;
+	animation: info5_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.10s;
+}
+
+.info6 {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 180pt;
+	height: 60pt;
+	top: 300%;
+	left: 43%;
+}
+
+.infotext6 {
+	position: absolute;
+	color: #186534;
+	font-size: 15pt;
+	top: 20%;
+	left: 22%;
+
+}
+
+.infotext61 {
+	position: absolute;
+	color: black;
+	font-size: 15pt;
+	top: 50%;
+	left: 38%;
+}
+
+@keyframes info6_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info {
+	opacity: 0;
+	animation: info6_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.10s;
+}
+
+.info7 {
+	position: absolute;
+	border: solid 1px black;
+	background: #FDFF97;
+	width: 180pt;
+	height: 60pt;
+	top: 300%;
+	left: 74%;
+}
+
+.infotext7 {
+	position: absolute;
+	color: #186534;
+	font-size: 15pt;
+	top: 20%;
+	left: 22%;
+
+}
+
+.infotext71 {
+	position: absolute;
+	color: black;
+	font-size: 15pt;
+	top: 50%;
+	left: 38%;
+}
+
+@keyframes info7_fade {
+	0% {opacity: 0; }
+	100% {opacity: 1; }
+}
+
+.info {
+	opacity: 0;
+	animation: info7_fade 2s;
+	animation-fill-mode: forwards;
+	animation-delay: 0.10s;
+}
+
+
+
+
+
+
